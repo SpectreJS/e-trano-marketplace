@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Listings live in src/data/listings.ts, captured from e-trano.com; shared logic in src/lib/listings.ts. Why: no backend/API access to the real site yet.
+- Favorites are stored in localStorage via src/lib/favorites.ts. Why: no accounts in this app; move to the real backend when connected.
+- Connexion and "Déposer une annonce" link to e-trano.com. Why: those flows live on the existing site.
+- Animations are CSS + IntersectionObserver (Reveal component), no GSAP/Framer. Why: keep bundle light; honour prefers-reduced-motion in styles.css.
